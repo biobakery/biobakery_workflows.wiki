@@ -64,4 +64,6 @@ $ cd ../
 ```
 
 Finally run the workflows replacing local jobs and threads based on the total cores available. 
+```
 $ biobakery_workflows wmgx --input input_test_run --output output_test_run --bypass-strain-profiling --local-jobs 2 --threads 8
+```

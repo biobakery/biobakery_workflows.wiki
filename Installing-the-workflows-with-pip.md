@@ -1,8 +1,8 @@
 ## Installing the workflows with pip
 
-This page contains information on how to install the workflows and dependencies with pip packages for the WGX workflow when bypassing the strain profiling tasks. Please see the [StrainPhlAn](http://segatalab.cibio.unitn.it/tools/strainphlan/) documentation on how to install the tool for workflows that also require strain profiling.
+This page contains information on how to install the workflows and dependencies with pip packages for the WGX workflow when bypassing the strain profiling tasks. Please see the [StrainPhlAn](http://segatalab.cibio.unitn.it/tools/strainphlan/) documentation on how to install the tool StrainPhlan which is used for workflows that require strain profiling.
 
-First, install python3.6 or 3.7 if needed. These are the two python versions we use for development and testing. **Please note:** These are the only two commands for the installation that would require root. In this section also install the required compilers to install the tool dependencies. Plus install pip if needed to install the bioBakery python packages. Please change yum to your package manager which might be different based on your operating system.
+First, install python3.6 or 3.7 if needed. These are the two python versions we use for development and testing. **Please note:** These are the only two commands for the installation that would require root. In this section also install the required compilers to install the tool dependencies. Plus install pip if needed to install the bioBakery python packages. Please change yum to your package manager which might be different depending on your operating system.
  
 ```
 $ sudo yum update
@@ -16,7 +16,7 @@ $ python3 -m venv install_workflows
 $ source install_workflows/bin/activate
 ```
 
-Now install the latest Kneaddata from source to get dependencies (eg bowtie2, trf, trimmomatic). Installing bioBakery tools from source will install all the required dependencies. These do not always get installed if your default PyPI settings are to install packages from wheels. Please note some of these dependencies are compiled during the installation and so require the compilers listed above plus at least 3Gb of available memory.
+Now install the latest Kneaddata from source to also install dependencies (eg bowtie2, trf, trimmomatic). Installing bioBakery tools from source will install all the required dependencies. These do not always get installed if your default PyPI settings are to install packages from wheels. Please note some of these dependencies are compiled during the installation and so require the compilers listed above plus at least 3Gb of available memory.
 ```
 $ pip install kneaddata==0.10.0 --no-binary :all:
 ```

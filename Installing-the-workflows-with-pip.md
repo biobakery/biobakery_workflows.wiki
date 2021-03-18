@@ -1,6 +1,6 @@
 ## Installing the workflows with pip
 
-This page contains information on how to install the workflows and dependencies with pip packages for the WGX workflow when bypassing the strain profiling. Please see the [StrainPhlAn](http://segatalab.cibio.unitn.it/tools/strainphlan/) documentation on how to install the tool for workflows that also require strain profiling.
+This page contains information on how to install the workflows and dependencies with pip packages for the WGX workflow when bypassing the strain profiling tasks. Please see the [StrainPhlAn](http://segatalab.cibio.unitn.it/tools/strainphlan/) documentation on how to install the tool for workflows that also require strain profiling.
 
 First, install python3.6 or 3.7 if needed. These are the two python versions we use for development and testing. **Please note:** These are the only two commands for the installation that would require root. In this section also install the required compilers to install the tool dependencies. Plus install pip if needed to install the bioBakery python packages. Please change yum to your package manager which might be different based on your operating system.
  

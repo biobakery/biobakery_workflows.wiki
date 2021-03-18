@@ -55,11 +55,13 @@ $ biobakery_workflows_databases --install wmgx
 Prior to a full run, test the install with a demo run. The full instructions can be found in the [bioBakery workflow tutorial](https://github.com/biobakery/biobakery/wiki/biobakery_workflows#2-metagenome-profiling).
 
 First download the small demo input files.
+```
 $ mkdir input_test_run
 $ cd input_test_run
 $ wget https://github.com/biobakery/biobakery_workflows/raw/master/examples/tutorial/input/HD32R1_subsample.fastq.gz
 $ wget https://github.com/biobakery/biobakery_workflows/raw/master/examples/tutorial/input/HD42R4_subsample.fastq.gz
 $ cd ../
+```
 
 Finally run the workflows replacing local jobs and threads based on the total cores available. 
 $ biobakery_workflows wmgx --input input_test_run --output output_test_run --bypass-strain-profiling --local-jobs 2 --threads 8

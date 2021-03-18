@@ -16,7 +16,7 @@ $ python3 -m venv install_workflows
 $ source install_workflows/bin/activate
 ```
 
-Now install the latest Kneaddata from source to also install dependencies (eg bowtie2, trf, trimmomatic). Installing bioBakery tools from source will install all the required dependencies. These do not always get installed if your default PyPI settings are to install packages from wheels. Please note some of these dependencies are compiled during the installation and so require the compilers listed above plus at least 3Gb of available memory.
+Now install the latest Kneaddata from source to also install dependencies (eg bowtie2, trf, trimmomatic). Installing bioBakery tools from source will install all the required dependencies. These do not always get installed if your default pip settings are to install packages from wheels. Please note some of these dependencies are compiled during the installation and so require the compilers listed above plus at least 3Gb of available memory.
 ```
 $ pip install kneaddata==0.10.0 --no-binary :all:
 ```

@@ -1,4 +1,4 @@
-Welcome to the biobakery_workflows wiki!
+## Installing the workflows
 
 This page contains information on how to install the workflows and dependencies with PyPI packages for the WGX workflow when bypassing the strain profiling. Please see the [StrainPhlAn](http://segatalab.cibio.unitn.it/tools/strainphlan/) documentation on how to install the tool for workflows that also require strain profiling.
 
